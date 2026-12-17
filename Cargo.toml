@@ -1,0 +1,9 @@
+[package]
+name = "camel"
+version = "0.1.1"
+edition = "2021"
+description = "Convert text between camelCase, snake_case, kebab-case, and PascalCase."
+license = "MIT"
+repository = "https://github.com/s-tech-labs/camel"
+
+[dependencies]
